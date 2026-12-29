@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+.venv/
+.DS_Store
+/venv/
+__pycache__/
+*.log
+*.env
+.env
+.pytest_cache/
+allure-results/
+allure-report/
+*.py[cod]
+/files/playwright_trace/*.zip
